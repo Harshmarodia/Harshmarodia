@@ -14,7 +14,7 @@
 
 <!-- SOCIAL, PORTFOLIO, ROLE & LIVE VISITORS BADGES -->
 <p>
-  <a href="https://www.linkedin.com/in/harsh-marodia-297aa63b9"><img src="https://img.shields.io/badge/LinkedIn-harsh--marodia-E5A93B?style=flat-square&logo=linkedin&logoColor=F4EFE6&labelColor=14100D" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/harsh-marodia-51506a228/"><img src="https://img.shields.io/badge/LinkedIn-harsh--marodia-E5A93B?style=flat-square&logo=linkedin&logoColor=F4EFE6&labelColor=14100D" alt="LinkedIn" /></a>
   <a href="mailto:harshmarodia1207@gmail.com"><img src="https://img.shields.io/badge/Email-harshmarodia1207@gmail.com-C92E5A?style=flat-square&logo=gmail&logoColor=F4EFE6&labelColor=14100D" alt="Email" /></a>
   <a href="https://harshmarodia.github.io/"><img src="https://img.shields.io/badge/Portfolio-harshmarodia.github.io-2DBE7B?style=flat-square&logo=googlechrome&logoColor=F4EFE6&labelColor=14100D" alt="3D Portfolio OS" /></a>
   <img src="https://img.shields.io/badge/Work-ZIU_AI_Intern-E5A93B?style=flat-square&logo=github&logoColor=F4EFE6&labelColor=14100D" alt="AI Intern at ZIU" />
@@ -90,6 +90,6 @@
   <img src="./assets/footer-3d.svg" alt="Harsh Marodia — Systems Over Noise" width="100%" />
 </a>
 
-<sub>Built with bespoke 3D vector motion, Kubo companion &amp; automated GitHub Actions · <a href="https://harshmarodia.github.io/">Launch Full 3D Portfolio OS ↗</a></sub>
+<sub>Built with bespoke 3D vector motion, Kubo companion &amp; automated GitHub Actions · <a href="https://harshmarodia.github.io/">Launch Full 3D Portfolio OS ↗</a> · <a href="https://www.linkedin.com/in/harsh-marodia-51506a228/">LinkedIn ↗</a></sub>
 
 </div>
