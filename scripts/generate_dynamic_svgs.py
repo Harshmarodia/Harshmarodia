@@ -310,7 +310,7 @@ def build_contrib_3d(cal: Dict[str, Any]) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="3D Isometric GitHub Contribution Skyline">
   {card_shell(w, h, uid, PALETTE["gold"])}
     <!-- Header -->
-    <text x="36" y="42" fill="{PALETTE['gold']}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" letter-spacing="1.8">04 // 3D CONTRIBUTION SKYLINE — LIVE GITHUB CALENDAR</text>
+    <text x="36" y="42" fill="{PALETTE['gold']}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" letter-spacing="1.8">3D CONTRIBUTION SKYLINE — LIVE GITHUB CALENDAR</text>
     <circle cx="1008" cy="38" r="4" fill="{PALETTE['live']}">
       <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
     </circle>
@@ -437,7 +437,7 @@ def build_stats_3d(tele: Dict[str, Any], total_contribs: int) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="Live GitHub Language Orbit and Account Vitals">
   {card_shell(w, h, uid, PALETTE["crimson"])}
-    <text x="36" y="42" fill="{PALETTE['crimson_bright']}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" letter-spacing="1.8">05 // REPOSITORY TELEMETRY — LIVE GITHUB API BREAKDOWN</text>
+    <text x="36" y="42" fill="{PALETTE['crimson_bright']}" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" letter-spacing="1.8">REPOSITORY TELEMETRY — LIVE GITHUB API BREAKDOWN</text>
     <text x="1164" y="42" text-anchor="end" fill="{PALETTE['dim']}" font-family="{FONT_MONO}" font-size="10.5">ZERO THIRD-PARTY PROXY · SELF-HOSTED SVG</text>
     <line x1="36" y1="56" x2="1164" y2="56" stroke="{PALETTE['border']}" stroke-width="1"/>
 
